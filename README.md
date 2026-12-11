@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Abhishek Yadav 👋
 
-<!--
-**abhishekk93/abhishekk93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | MBA in Business Analytics
 
-Here are some ideas to get you started:
+I am currently developing my skills in data analytics and learning how to turn raw data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technical Skills
+
+- Microsoft Excel
+- SQL
+- Power BI
+
+📚 Currently Learning
+
+- Data Analysis
+- Data Cleaning
+- Data Visualization
+- Business Intelligence
+
+🎯 Career Goal
+
+Looking for opportunities to start my career in Data Analytics or Business Analytics and gain practical industry experience.
+
+🔗 Connect with Me
+
+"LinkedIn" (https://www.linkedin.com/in/abhishek-yadav-970560367)
